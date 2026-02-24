@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPU Dynamo - Tracking the Price of AI</title>
+    <meta name="description" content="GPU Dynamo - Tracking the Price of AI. Coming Soon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0c1628;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+        /* Subtle animated background gradient matching logo blues and oranges */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 40%, rgba(59, 130, 246, 0.06) 0%, transparent 50%),
+                        radial-gradient(ellipse at 70% 60%, rgba(232, 156, 40, 0.06) 0%, transparent 50%);
+            animation: drift 20s ease-in-out infinite alternate;
+            z-index: 0;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-5%, 3%) rotate(2deg); }
+        }
+
+        .container {
+            text-align: center;
+            z-index: 1;
+            padding: 2rem;
+        }
+
+        .logo-container {
+            margin-bottom: 2.5rem;
+        }
+
+        .logo-container img {
+            max-width: 480px;
+            width: 85vw;
+            height: auto;
+            filter: drop-shadow(0 4px 24px rgba(232, 156, 40, 0.15));
+        }
+
+        .tagline {
+            font-size: clamp(1.2rem, 2.8vw, 1.6rem);
+            font-weight: 600;
+            color: #cbd5e1;
+            letter-spacing: 0.02em;
+            line-height: 1.6;
+        }
+
+        .coming-soon {
+            display: inline-block;
+            margin-top: 1.2rem;
+            font-size: clamp(0.85rem, 1.8vw, 1rem);
+            font-weight: 700;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: #e89c28;
+            position: relative;
+        }
+
+        .coming-soon::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #3b82f6, #e89c28);
+            margin: 1.5rem auto 0;
+            border-radius: 2px;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.5; width: 60px; }
+            50% { opacity: 1; width: 90px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <!--
+                INSTRUCTIONS: Place your logo file (logo.png) in the same folder as this index.html.
+                The img tag below will display it automatically.
+            -->
+            <img src="logo.png" alt="GPU Dynamo">
+        </div>
+        <p class="tagline">Tracking the Price of AI.</p>
+        <p class="coming-soon">Coming Soon</p>
+    </div>
+</body>
+</html>
